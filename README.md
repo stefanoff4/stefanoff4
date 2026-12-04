@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hola, soy Stefano Erazo 👋
 
-<!--
-**stefanoff4/stefanoff4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería de Sistemas de Información en la UPC (Lima, Perú).
+Me interesa la automatización de procesos, el análisis de datos y los KPI.
 
-Here are some ideas to get you started:
+## Qué sé hacer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Lenguajes:** Python, C++, JavaScript
+- **Datos:** MySQL, MongoDB, Power BI, pandas, openpyxl
+- **Web y diseño:** HTML, CSS, diseño UX/UI con Figma
+- **Aplicaciones:** Windows Forms con conexión a SQL, Power Apps (básico)
+- **Herramientas:** Git, GitHub, Excel, Visual Studio Code
+
+## Proyectos
+
+- [Automatizacion-kpi-logistica](https://github.com/stefanoff4/Automatizacion-kpi-logistica):
+  automatiza la consolidación de liquidaciones diarias y genera KPI con tablas y gráficos
+  (Python, pandas, openpyxl).
+
+## Qué busco
+
+Prácticas en tecnología y datos, donde pueda aportar con automatización y análisis.
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/stefano-erazo-huapaya-40965b192/)
