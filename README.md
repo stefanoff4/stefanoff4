@@ -16,6 +16,9 @@ Me interesa la automatización de procesos, el análisis de datos y los KPI.
 - [Automatizacion-kpi-logistica](https://github.com/stefanoff4/Automatizacion-kpi-logistica):
   automatiza la consolidación de liquidaciones diarias y genera KPI con tablas y gráficos
   (Python, pandas, openpyxl).
+- [NexoAgenda](https://github.com/stefanoff4/Nexoagenda-gestion-citas):
+  aplicación de escritorio en C# y SQL Server para gestionar citas de consultoría, con arquitectura
+  por capas y Entity Framework Core. Proyecto grupal de la UPC, donde desarrollé el módulo de clientes.
 
 ## Qué busco
 
